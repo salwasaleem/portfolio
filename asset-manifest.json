@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/salwasaleem/portfolio.git/static/css/main.0b054bbf.css",
+    "main.js": "/salwasaleem/portfolio.git/static/js/main.aa2be2d7.js",
+    "index.html": "/salwasaleem/portfolio.git/index.html",
+    "main.0b054bbf.css.map": "/salwasaleem/portfolio.git/static/css/main.0b054bbf.css.map",
+    "main.aa2be2d7.js.map": "/salwasaleem/portfolio.git/static/js/main.aa2be2d7.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0b054bbf.css",
+    "static/js/main.aa2be2d7.js"
+  ]
+}
